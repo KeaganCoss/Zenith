@@ -201,6 +201,18 @@ window.ZENITH = {
     // Loot
     {
       category: "Loot",
+      title: "Xander OSRS · Hydra Pet!",
+      caption: "Alchemical Hydra · 542 kc",
+      image: "gallery/loot/XanderOSRS_Hydra_Pet.png",
+    },
+        {
+      category: "Loot",
+      title: "FitzRight · Rusty Coin",
+      caption: "Alchemical Hydra · 16,134 kc",
+      image: "gallery/loot/FitzRight_Plundered_Salvage.png",
+    },
+    {
+      category: "Loot",
       title: "Runemetal167 · Alchemical Hydra",
       caption: "Alchemical Hydra · 1,527 kc",
       image: "gallery/loot/Runemetal167_Hydra_Lootpng.png",
