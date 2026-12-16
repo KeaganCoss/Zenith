@@ -279,7 +279,7 @@ img {
 }
 
 .hero--home::before {
-    background-image: url("https://oldschool.runescape.wiki/images/thumb/Fighting_Great_Olm.png/800px-Fighting_Great_Olm.png?49cef&20180430185943");
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROHyrArvLpOXZn-stoDnuV-Ncv4k8IVfUt3Fspn_rIYaWMMLUVLkkoyno&s=10");
     background-position: center 42%;
     background-size: cover;
     filter: saturate(0.64);
