@@ -2,6 +2,11 @@ window.ZENITH = {
   invite: "https://discord.gg/8zNn5fgq6T",
   events: [
     {
+      title: "Boss of the week (December 12th 2026 - December 21st 2026): Mad Angel",
+      image: "eventscreenshots/Mad_Angel.webp",
+      description: "Mad Angel: Mini boss of the week.",
+    },
+    {
       title: "Raid of the Month (November - 2026): Chambers of Xeric",
       image: "eventscreenshots/Fighting_Great_Olm.webp",
       description: "The Great Olm, the guardian of the deep!",
