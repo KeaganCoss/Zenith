@@ -209,7 +209,7 @@ window.ZENITH = {
       category: "Loot",
       title: "FitzRight · Rusty Coin",
       caption: "Alchemical Hydra · 16,134 kc",
-      image: "gallery/loot/FitzRight_Plundered_Salvage.png",
+      image: "gallery/loot/FitzRight_PlunderedSalvage.png",
     },
     {
       category: "Loot",
