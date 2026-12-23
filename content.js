@@ -206,6 +206,12 @@ window.ZENITH = {
     // Loot
     {
       category: "Loot",
+      title: "RealSqueeky · Jar of Stone!",
+      caption: "Grotesque Guardians · 4,194 kc",
+      image: "gallery/loot/RealSqueeky_JarofStone.png",
+    },
+    {
+      category: "Loot",
       title: "Xander OSRS · Hydra Pet!",
       caption: "Alchemical Hydra · 542 kc",
       image: "gallery/loot/XanderOSRS_Hydra_Pet.png",
