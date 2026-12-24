@@ -139,6 +139,12 @@ window.ZENITH = {
     // Achievements
     {
       category: "Achievements",
+      title: "Gavbin · Rock Golem Pet",
+      caption: "Collection Log",
+      image: "gallery/Achievements/Gavbin_RockGolem.png",
+    },
+    {
+      category: "Achievements",
       title: "FitzRight · 600th Collection Log",
       caption: "Collection Log",
       image: "gallery/Achievements/FitzRight_600thclog.png",
